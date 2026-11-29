@@ -14,7 +14,7 @@
     $pageTitle = "Reviews";
     include "header.php";
 ?>
-        <h1>Post a rating</h1>
+        <h1>Post a review</h1>
         <hr>
         <form action="save_review.php" method="POST">
             <input name="user_name" type="text" placeholder="Enter name..." required>
@@ -25,7 +25,7 @@
             <button type="submit">Submit</button>
         </form>
 
-        <h2>Previous Ratings</h2>
+        <h2>Previous reviews</h2>
         <?php
         foreach ($reviews as $row):
         ?>
