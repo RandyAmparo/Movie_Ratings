@@ -14,7 +14,7 @@
     $pageTitle = "Reviews";
     include "header.php";
 ?>
-        <h1>Post a review</h1>
+        <h1>Post a Review</h1>
         <hr>
         <form action="save_review.php" method="POST">
             <input name="user_name" type="text" placeholder="Enter name..." required>
