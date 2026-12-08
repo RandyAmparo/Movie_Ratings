@@ -3,7 +3,7 @@
     class Database{
         private $host = "localhost";
         private $username = "root";
-        private $password = "Bestbulldog9835!";
+        private $password = "";
         private $database = "movie_rating_db";
 
         public function connect(){
