@@ -1,4 +1,4 @@
-?php
+<?php
 
 //Check if there is a server request method 
 if($_SERVER["REQUEST_METHOD"] == "POST"){
